@@ -1,0 +1,371 @@
+<!DOCTYPE html>
+<html lang="es"><head><meta charset="utf-8">
+<title>Tu primera cena de Navidad</title>
+<meta name="claude:search" content="Página de venta de una guía en PDF con 16 recetas para la primera cena de Navidad. Tiene reloj interactivo, fotos tipo polaroid, tarjetas plegables, preguntas frecuentes y botón de compra.">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Young+Serif&family=Kalam:wght@400;700&family=Nunito:wght@400;700;800&display=swap">
+<style>
+:root{--pine:#2F4A3A;--pine2:#233A2D;--berry:#A8323A;--berry2:#7E2229;--cream:#F7EFE2;--card:#FFFAF0;--gold:#C99A3B;--ink:#3B2A22;--soft:#6B5547}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{background:var(--cream);color:var(--ink);font:400 17px/1.6 Nunito,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Young Serif",Georgia,serif;font-weight:400;line-height:1.15;text-wrap:balance}
+h2{font-size:clamp(28px,4.6vw,46px);text-align:center}
+.hand{font-family:Kalam,cursive;font-size:20px;line-height:1.4}
+.lead{text-align:center;max-width:56ch;margin:12px auto 0;color:var(--soft)}
+img{display:block;max-width:100%}
+section{padding:80px 20px;position:relative}
+.wrap{max-width:1080px;margin:0 auto}
+.dark{background:var(--pine);color:var(--cream)} .dark .lead{color:#E4D9C6}
+.btn{display:inline-block;background:var(--berry);color:#fff;font-weight:800;font-size:18px;text-decoration:none;text-align:center;padding:16px 28px;border-radius:40px;border:2px dashed rgba(255,255,255,.7);box-shadow:0 0 0 5px var(--berry);margin:6px;transition:transform .2s,background .2s,box-shadow .2s}
+.btn:hover{background:var(--berry2);box-shadow:0 0 0 5px var(--berry2);transform:translateY(-3px) rotate(-1deg)}
+a:focus-visible,button:focus-visible,summary:focus-visible{outline:3px solid var(--gold);outline-offset:6px}
+.tape{position:absolute;top:-11px;left:50%;width:84px;height:22px;margin-left:-42px;transform:rotate(-4deg);background:repeating-linear-gradient(45deg,#A8323Acc 0 7px,#F7EFE2dd 7px 14px);z-index:2}
+.tilt{transition:transform .25s ease;transform:perspective(800px) rotateX(var(--rx,0deg)) rotateY(var(--ry,0deg))}
+.js .reveal{opacity:0;translate:0 50px;rotate:-4deg;transition:opacity .7s,translate .7s,rotate .7s,transform .25s}
+.js .reveal.in{opacity:1;translate:0 0;rotate:0deg}
+#snow{position:fixed;inset:0;width:100%;height:100%;pointer-events:none;z-index:50}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important} .js .reveal{opacity:1;translate:none;rotate:none} #snow{display:none}}
+</style></head><body>
+<script>document.body.classList.add('js')</script>
+<canvas id="snow" aria-hidden="true"></canvas>
+
+<style>
+.ribbon{overflow:hidden;white-space:nowrap;background:var(--berry);color:var(--cream);border-block:4px dashed var(--cream);outline:6px solid var(--berry);position:relative;z-index:3;font-family:Kalam,cursive;font-size:19px;padding:7px 0}
+.ribbon div{display:inline-block;animation:run 30s linear infinite} .ribbon span{padding:0 20px}
+.ribbon:hover div{animation-play-state:paused}
+@keyframes run{to{transform:translateX(-50%)}}
+</style>
+<div class="ribbon"><div><span>16 recetas</span><span>✶</span><span>menú para 6</span><span>✶</span><span>reloj hora por hora</span><span>✶</span><span>lista para tachar</span><span>✶</span><span>16 recetas</span><span>✶</span><span>menú para 6</span><span>✶</span><span>reloj hora por hora</span><span>✶</span><span>lista para tachar</span><span>✶</span><span>16 recetas</span><span>✶</span><span>menú para 6</span><span>✶</span><span>reloj hora por hora</span><span>✶</span><span>lista para tachar</span><span>✶</span><span>16 recetas</span><span>✶</span><span>menú para 6</span><span>✶</span><span>reloj hora por hora</span><span>✶</span><span>lista para tachar</span><span>✶</span><span>16 recetas</span><span>✶</span><span>menú para 6</span><span>✶</span><span>reloj hora por hora</span><span>✶</span><span>lista para tachar</span><span>✶</span><span>16 recetas</span><span>✶</span><span>menú para 6</span><span>✶</span><span>reloj hora por hora</span><span>✶</span><span>lista para tachar</span><span>✶</span></div></div>
+
+<style>
+.hero{background:var(--pine);color:var(--cream);padding-top:64px}
+.hero .wrap{display:grid;grid-template-columns:1.05fr .95fr;gap:56px;align-items:center}
+.hero .wrap>*{min-width:0}
+.hero h1{font-size:clamp(36px,5.4vw,66px)}
+.hero .hand{color:#F0CC7A;font-size:26px;margin:16px 0 8px;transform:rotate(-1.5deg)}
+.hero p.sub{max-width:46ch;margin-bottom:26px}
+.count{display:inline-block;background:#F6DE8D;color:var(--ink);padding:8px 16px;margin-bottom:22px;transform:rotate(-2deg);font-family:Kalam,cursive;font-size:19px}
+.tiny{font-size:14px;margin-top:18px;opacity:.85}
+.arch{position:relative;max-width:460px;width:100%;margin:0 auto;padding:12px;border:2px dashed #F7EFE299;border-radius:999px 999px 18px 18px}
+.arch img{width:100%;height:auto;aspect-ratio:4/5;object-fit:cover;border-radius:999px 999px 10px 10px}
+.stk{position:absolute;width:72px;height:72px;animation:bob 4s ease-in-out infinite;filter:drop-shadow(0 3px 0 #0003)}
+@keyframes bob{50%{translate:0 -10px;rotate:8deg}}
+@media(max-width:800px){.hero .wrap{grid-template-columns:1fr;text-align:center} .hero p.sub{margin-inline:auto}}
+</style>
+<section class="hero"><div class="wrap">
+<div>
+<div class="count" id="count">Para tu cena del 24 de diciembre</div>
+<h1>16 recetas para tu primera cena de Navidad</h1>
+<p class="hand">aunque nunca hayas cocinado</p>
+<p class="sub">Este año te tocó la cena. Respira, aquí nadie nace sabiendo: esta guía te lleva de la mano desde la lista de compras hasta la mesa servida.</p>
+<a class="btn" href="https://whop.com/checkout/plan_syB3SIdNMdigQ" target="_blank" rel="noopener">Quiero mi guía por $7.99</a>
+<p class="tiny">Guía en PDF. Pago seguro en Whop. Reembolso hasta 7 días.</p>
+</div>
+<div class="arch">
+<img src="img/mesa.jpg" alt="Mesa navideña con pavo, árbol de queso crema, corona caprese y bebidas" width="1200" height="1090">
+<svg class="stk" style="left:-20px;bottom:40px" viewBox="0 0 64 64" aria-hidden="true"><circle cx="32" cy="32" r="31" fill="#FFFAF0"/><path d="M24 54V22c0-14 20-14 20 0v4" fill="none" stroke="#A8323A" stroke-width="9" stroke-linecap="round"/><path d="M24 54V22c0-14 20-14 20 0v4" fill="none" stroke="#fff" stroke-width="9" stroke-dasharray="5 8"/></svg>
+<svg class="stk" style="right:-18px;top:28%;animation-delay:-2s" viewBox="0 0 64 64" aria-hidden="true"><circle cx="32" cy="32" r="31" fill="#FFFAF0"/><g fill="#4E7A52"><path d="M31 33C22 36 11 30 9 18c11-2 21 3 22 15z"/><path d="M33 33c9 3 20-3 22-15-11-2-21 3-22 15z"/></g><g fill="#A8323A"><circle cx="27" cy="39" r="6"/><circle cx="38" cy="39" r="6"/><circle cx="32" cy="47" r="6"/></g></svg>
+</div>
+</div></section>
+
+<style>
+.notes{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:34px;margin-top:44px}
+.note{position:relative;background:#F6DE8D;color:var(--ink);padding:34px 22px 26px;text-align:center;box-shadow:4px 6px 0 #0002}
+.n2{background:#F3CFC9} .n3{background:#CFE0C3}
+.notes .note .hand{font-size:24px}
+</style>
+<section><div class="wrap">
+<h2>¿Te suena alguna de estas?</h2>
+<div class="carousel"><div class="note "><span class="tape"></span><p class="hand">«¿Y si se me quema todo?»</p><p>Tienes pasos cortos y temperaturas claras.</p></div><div class="note n2"><span class="tape"></span><p class="hand">«No sé ni qué comprar»</p><p>Vas al súper con la lista y tachas.</p></div><div class="note n3"><span class="tape"></span><p class="hand">«No me va a dar tiempo de arreglarme»</p><p>El reloj ya te guarda hora y media para ti.</p></div><div class="note "><span class="tape"></span><p class="hand">«No sé por dónde empezar»</p><p>El plan de 3 días te dice qué va primero.</p></div><div class="note n2"><span class="tape"></span><p class="hand">«¿Cuándo está listo el pavo?»</p><p>La guía te dice la temperatura y dónde medirla.</p></div><div class="note n3"><span class="tape"></span><p class="hand">«No quiero decidir tanto»</p><p>Usa el menú de «no quiero pensar».</p></div><div class="note "><span class="tape"></span><p class="hand">«No me gusta el pavo»</p><p>Cámbialo por jamón glaseado o pollo al limón.</p></div><div class="note n2"><span class="tape"></span><p class="hand">«¿Y si algo me sale mal?»</p><p>Hay una página con 6 imprevistos y cómo salir de ellos.</p></div></div></div></section>
+
+<style>
+.clockgrid{display:grid;grid-template-columns:.8fr 1.2fr;gap:48px;margin-top:40px;align-items:start}
+.clockgrid>*{min-width:0}
+.clockbox{position:sticky;top:60px;text-align:center}
+.clockbox svg{width:min(300px,100%);height:auto}
+.clockbox output{display:block;font-family:"Young Serif",serif;font-size:40px}
+.hand-h,.hand-m{transform-origin:100px 100px;transition:transform .9s cubic-bezier(.3,1.4,.5,1)}
+.hours{list-style:none;display:grid;gap:16px}
+.hours button{width:100%;display:flex;gap:18px;text-align:left;font:inherit;color:var(--cream);background:var(--pine2);border:2px dashed #F7EFE244;border-radius:16px;padding:20px;cursor:pointer;transition:background .3s,color .3s,translate .3s}
+.hours b{font-family:"Young Serif",serif;font-weight:400;font-size:24px;min-width:66px}
+.hours span{min-width:0} .hours strong{display:block;font-size:19px}
+.hours button.on{background:var(--cream);color:var(--ink);border-color:var(--berry);translate:8px 0}
+@media(max-width:800px){.clockgrid{grid-template-columns:1fr} .clockbox{top:0;z-index:4;background:var(--pine);padding:8px 0} .clockbox svg{width:130px} .clockbox output{font-size:26px} .hours button.on{translate:0}}
+</style>
+<section class="dark"><div class="wrap">
+<h2>El 24, sigue el reloj</h2>
+<p class="lead">Un adelanto de tu día, pensado para cenar a las 20:00. Desliza y mira cómo avanza.</p>
+<div class="clockgrid">
+<div class="clockbox">
+<svg viewBox="0 0 200 200" aria-hidden="true"><circle cx="100" cy="100" r="96" fill="#A8323A"/><circle cx="100" cy="100" r="82" fill="#F7EFE2"/><g stroke="#3B2A22" stroke-width="3" stroke-linecap="round"><path d="M100 26v8" transform="rotate(0 100 100)"/><path d="M100 26v8" transform="rotate(30 100 100)"/><path d="M100 26v8" transform="rotate(60 100 100)"/><path d="M100 26v8" transform="rotate(90 100 100)"/><path d="M100 26v8" transform="rotate(120 100 100)"/><path d="M100 26v8" transform="rotate(150 100 100)"/><path d="M100 26v8" transform="rotate(180 100 100)"/><path d="M100 26v8" transform="rotate(210 100 100)"/><path d="M100 26v8" transform="rotate(240 100 100)"/><path d="M100 26v8" transform="rotate(270 100 100)"/><path d="M100 26v8" transform="rotate(300 100 100)"/><path d="M100 26v8" transform="rotate(330 100 100)"/></g><path class="hand-h" id="hh" d="M100 100V58" stroke="#2F4A3A" stroke-width="7" stroke-linecap="round"/><path class="hand-m" id="hm" d="M100 100V36" stroke="#A8323A" stroke-width="4" stroke-linecap="round"/><circle cx="100" cy="100" r="7" fill="#C99A3B"/></svg>
+<output id="now">13:00</output>
+</div>
+<ol class="hours"><li><button type="button" data-h="13" data-m="0"><b>13:00</b><span><strong>Come algo tú</strong>Más tarde no vas a tener tiempo.</span></button></li><li><button type="button" data-h="14" data-m="0"><b>14:00</b><span><strong>Pon la mesa</strong>Las fuentes, cerca de la cocina y con su papelito.</span></button></li><li><button type="button" data-h="15" data-m="45"><b>15:45</b><span><strong>El pavo entra al horno</strong>Pones las alarmas y respiras.</span></button></li><li><button type="button" data-h="16" data-m="0"><b>16:00</b><span><strong>Tu tiempo para arreglarte</strong>Una hora y media para bañarte y vestirte con calma. No cocines en este rato.</span></button></li><li><button type="button" data-h="17" data-m="30"><b>17:30</b><span><strong>Delantal puesto</strong>Dejas lista la jarra del mocktail.</span></button></li><li><button type="button" data-h="19" data-m="20"><b>19:20</b><span><strong>Decora el árbol de queso</strong>Y llévalo a la mesa con las galletas.</span></button></li><li><button type="button" data-h="20" data-m="0"><b>20:00</b><span><strong>A la mesa</strong>Con cara de «esto lo hice sin esfuerzo».</span></button></li></ol>
+</div></div></section>
+
+<style>
+.cat{margin-top:64px}
+.cathead{text-align:center;margin-bottom:34px} .cathead h3{font-size:30px;color:var(--pine)} .cathead p{color:var(--berry)}
+.row{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:30px}
+.row.four{grid-template-columns:repeat(4,minmax(0,1fr))}
+.pola{position:relative;background:var(--card);padding:10px 10px 14px;box-shadow:0 8px 22px #3B2A2226}
+.pola img{width:100%;height:auto;aspect-ratio:4/5;object-fit:cover;transition:scale .4s}
+.pola:hover img{scale:1.03}
+.pola figcaption{font-family:"Young Serif",serif;text-align:center;padding-top:10px;line-height:1.25}
+.pola small{display:block;font:400 16px/1.3 Kalam,cursive;color:var(--soft);margin-top:4px}
+@media(max-width:800px){.row,.row.four{grid-template-columns:repeat(2,minmax(0,1fr));gap:22px 14px} .pola figcaption{font-size:15px} .row:not(.four) .pola:last-child{grid-column:1/-1;width:calc(50% - 7px);justify-self:center}}
+</style>
+<section><div class="wrap">
+<h2>Arma tu mesa como quieras</h2>
+<p class="lead">Escoge una opción por categoría y ya tienes cena. Si no quieres decidir, usa el menú recomendado.</p>
+<div class="cat"><div class="cathead"><h3>Entradas</h3><p class="hand">las 3 van sin horno</p></div><p class="swipe">desliza para ver más</p><div class="row"><figure class="pola reveal tilt "><span class="tape"></span><img src="img/arbol.jpg" alt="Árbol de queso crema" loading="lazy" width="600" height="760"><figcaption>Árbol de queso crema<small>la estrella de la mesa</small></figcaption></figure><figure class="pola reveal tilt "><span class="tape"></span><img src="img/huevos.jpg" alt="Huevos rellenos con tocineta" loading="lazy" width="600" height="760"><figcaption>Huevos rellenos con tocineta</figcaption></figure><figure class="pola reveal tilt "><span class="tape"></span><img src="img/caprese.jpg" alt="Corona caprese" loading="lazy" width="600" height="760"><figcaption>Corona caprese</figcaption></figure></div></div><div class="cat"><div class="cathead"><h3>Platos fuertes</h3><p class="hand">escoge uno y que el horno trabaje</p></div><p class="swipe">desliza para ver más</p><div class="row"><figure class="pola reveal tilt "><span class="tape"></span><img src="img/pavo.jpg" alt="Pavo con salsa" loading="lazy" width="600" height="760"><figcaption>Pavo con salsa<small>con plan para que no te dé pánico</small></figcaption></figure><figure class="pola reveal tilt "><span class="tape"></span><img src="img/jamon.jpg" alt="Jamón glaseado" loading="lazy" width="600" height="760"><figcaption>Jamón glaseado<small>mostaza, miel y piña</small></figcaption></figure><figure class="pola reveal tilt "><span class="tape"></span><img src="img/pollo.jpg" alt="Pollo al limón y ajo" loading="lazy" width="600" height="760"><figcaption>Pollo al limón y ajo<small>para cuando el pavo te da miedo</small></figcaption></figure></div></div><div class="cat"><div class="cathead"><h3>Guarniciones</h3><p class="hand">una o dos, según el hambre</p></div><p class="swipe">desliza para ver más</p><div class="row"><figure class="pola reveal tilt "><span class="tape"></span><img src="img/papas.jpg" alt="Papas en abanico gratinadas" loading="lazy" width="600" height="760"><figcaption>Papas en abanico gratinadas</figcaption></figure><figure class="pola reveal tilt "><span class="tape"></span><img src="img/ensalada.jpg" alt="Ensalada de granada y naranja" loading="lazy" width="600" height="760"><figcaption>Ensalada de granada y naranja</figcaption></figure><figure class="pola reveal tilt "><span class="tape"></span><img src="img/zanahorias.jpg" alt="Zanahorias con miel y tomillo" loading="lazy" width="600" height="760"><figcaption>Zanahorias con miel y tomillo</figcaption></figure></div></div><div class="cat"><div class="cathead"><h3>Postres</h3><p class="hand">con cara de que te costó mucho</p></div><p class="swipe">desliza para ver más</p><div class="row"><figure class="pola reveal tilt "><span class="tape"></span><img src="img/munecos.jpg" alt="Muñecos de nieve" loading="lazy" width="600" height="760"><figcaption>Muñecos de nieve<small>de galleta y queso crema</small></figcaption></figure><figure class="pola reveal tilt "><span class="tape"></span><img src="img/hojaldre.jpg" alt="Arbolitos de hojaldre" loading="lazy" width="600" height="760"><figcaption>Arbolitos de hojaldre<small>con Nutella</small></figcaption></figure><figure class="pola reveal tilt "><span class="tape"></span><img src="img/carlota.jpg" alt="Carlota de limón" loading="lazy" width="600" height="760"><figcaption>Carlota de limón<small>en vasitos</small></figcaption></figure></div></div><div class="cat"><div class="cathead"><h3>Bebidas, de regalo</h3><p class="hand">las que llevan alcohol son solo para mayores de 18</p></div><p class="swipe">desliza para ver más</p><div class="row four"><figure class="pola reveal tilt "><span class="tape"></span><img src="img/hielos.jpg" alt="Hielos navideños" loading="lazy" width="600" height="760"><figcaption>Hielos navideños<small>con espumoso o soda</small></figcaption></figure><figure class="pola reveal tilt "><span class="tape"></span><img src="img/mocktail.jpg" alt="Mocktail de arándano" loading="lazy" width="600" height="760"><figcaption>Mocktail de arándano<small>sin alcohol</small></figcaption></figure><figure class="pola reveal tilt "><span class="tape"></span><img src="img/mimosa.jpg" alt="Mimosa navideña" loading="lazy" width="600" height="760"><figcaption>Mimosa navideña</figcaption></figure><figure class="pola reveal tilt "><span class="tape"></span><img src="img/mule.jpg" alt="Mule navideño" loading="lazy" width="600" height="760"><figcaption>Mule navideño</figcaption></figure></div></div>
+<p class="tiny" style="text-align:center">Imágenes ilustrativas.</p>
+</div></section>
+
+<style>
+.folds{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px;margin-top:40px;align-items:start}
+.fold{background:var(--card);color:var(--ink);border-radius:14px;border:2px dashed var(--gold)}
+.fold summary{list-style:none;cursor:pointer;display:flex;justify-content:space-between;gap:14px;align-items:center;padding:18px 20px;font-weight:800}
+.fold summary::-webkit-details-marker{display:none}
+.fold i{flex:none;width:30px;height:30px;border-radius:50%;background:var(--berry);position:relative;transition:rotate .3s}
+.fold i::before,.fold i::after{content:"";position:absolute;left:8px;top:14px;width:14px;height:2px;background:#fff} .fold i::after{rotate:90deg}
+.fold[open] i{rotate:45deg}
+.fold p{padding:0 20px 20px;color:var(--soft);animation:unfold .4s ease}
+@keyframes unfold{from{opacity:0;transform:rotateX(-60deg);transform-origin:top}}
+@media(max-width:700px){.folds{grid-template-columns:1fr}}
+</style>
+<section class="dark"><div class="wrap">
+<h2>Lo que viene en tu guía</h2>
+<p class="lead">Toca cada tarjeta para desplegarla.</p>
+<div class="folds"><details class="fold tilt"><summary><span>Las 16 recetas</span><i aria-hidden="true"></i></summary><p>Entradas, platos fuertes, guarniciones, postres y bebidas. Una receta por página, con pocos pasos.</p></details><details class="fold tilt"><summary><span>El menú de «no quiero pensar»</span><i aria-hidden="true"></i></summary><p>Un combo ya armado para 6 personas. La lista, el plan y el reloj están pensados para él.</p></details><details class="fold tilt"><summary><span>Lista de compras para tachar</span><i aria-hidden="true"></i></summary><p>Con casillas, lista para imprimir y llevar al súper.</p></details><details class="fold tilt"><summary><span>Plan de 3 días</span><i aria-hidden="true"></i></summary><p>Qué comprar y qué dejar adelantado, para que el 24 no te agarre corriendo.</p></details><details class="fold tilt"><summary><span>Reloj del 24, hora por hora</span><i aria-hidden="true"></i></summary><p>Te dice a qué hora toca cada cosa y aparta tiempo para que te arregles.</p></details><details class="fold tilt"><summary><span>Si algo sale mal</span><i aria-hidden="true"></i></summary><p>6 imprevistos y cómo salir de ellos sin drama.</p></details><details class="fold tilt"><summary><span>Seguridad y alérgenos</span><i aria-hidden="true"></i></summary><p>Temperaturas de cocción, sobras y qué contiene cada plato.</p></details><details class="fold tilt"><summary><span>Bonus de Año Nuevo</span><i aria-hidden="true"></i></summary><p>Una receta corta y su propio reloj.</p></details></div>
+<p style="text-align:center;margin-top:36px"><a class="btn" href="https://whop.com/checkout/plan_syB3SIdNMdigQ" target="_blank" rel="noopener">Sí, quiero mi guía</a></p>
+</div></section>
+
+<style>
+.phones{display:grid;grid-template-columns:repeat(3,minmax(0,240px));justify-content:center;gap:30px;margin-top:44px}
+.phone{background:var(--ink);border-radius:30px;padding:10px}
+.screen{aspect-ratio:9/16;border-radius:22px;background:repeating-linear-gradient(135deg,var(--pine) 0 18px,var(--pine2) 18px 36px);color:var(--cream);display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:18px;gap:10px}
+.screen{position:relative;overflow:hidden;padding:0} .screen .play{position:absolute;top:50%;left:50%;margin:-31px 0 0 -31px;border:0;padding:0;cursor:pointer;z-index:2}
+.screen .play.hide{display:none}
+.vcap{font-family:Kalam,cursive;color:var(--cream);text-align:center;font-size:19px;padding:8px 4px 2px;margin:0}
+.screen video{width:100%;height:100%;object-fit:cover;border-radius:22px}
+.play{width:62px;height:62px;border-radius:50%;background:var(--berry) linear-gradient(#fff,#fff);background-repeat:no-repeat;position:relative;animation:pulse 2s infinite}
+.play{background:var(--berry)} .play::after{content:"";position:absolute;left:24px;top:18px;border-left:20px solid #fff;border-block:13px solid transparent}
+@keyframes pulse{50%{box-shadow:0 0 0 12px #A8323A33}}
+.slots{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:24px;margin-top:44px}
+.slot{position:relative;aspect-ratio:4/5;border:2px dashed var(--berry);background:var(--card);display:flex;flex-direction:column;justify-content:center;align-items:center;text-align:center;padding:14px}
+@media(max-width:800px){.phones{grid-template-columns:minmax(0,240px)} .slots{grid-template-columns:repeat(2,minmax(0,1fr));gap:20px 14px}}
+</style>
+<section><div class="wrap"><h2>Míralo en acción</h2><p class="lead">Tres videos cortos. Toca uno para verlo con sonido.</p><p class="swipe">desliza para ver más</p><div class="phones"><div class="phone tilt"><div class="screen"><video preload="metadata" playsinline poster="vid/desastre.jpg" src="vid/desastre.mp4" aria-label="El desastre"></video><button type="button" class="play" aria-label="Reproducir: El desastre"></button></div><p class="vcap">El desastre</p></div><div class="phone tilt"><div class="screen"><video preload="metadata" playsinline poster="vid/mama.jpg" src="vid/mama.mp4" aria-label="Con mamá"></video><button type="button" class="play" aria-label="Reproducir: Con mamá"></button></div><p class="vcap">Con mamá</p></div><div class="phone tilt"><div class="screen"><video preload="metadata" playsinline poster="vid/suegra.jpg" src="vid/suegra.mp4" aria-label="Con la suegra"></video><button type="button" class="play" aria-label="Reproducir: Con la suegra"></button></div><p class="vcap">Con la suegra</p></div></div></div></section>
+<section style="padding-top:0"><div class="wrap"><h2>Así se ve por dentro</h2><p class="lead">Toca una página para verla más grande.</p><div class="slots"><figure class="slot reveal"><span class="tape"></span><button type="button"><img src="img/dentro-munecos.jpg" alt="Una receta" width="600" height="750" loading="lazy"></button><figcaption>Una receta</figcaption></figure><figure class="slot reveal"><span class="tape"></span><button type="button"><img src="img/dentro-lista.jpg" alt="La lista de compras" width="600" height="750" loading="lazy"></button><figcaption>La lista de compras</figcaption></figure><figure class="slot reveal"><span class="tape"></span><button type="button"><img src="img/dentro-reloj.jpg" alt="El reloj del 24" width="600" height="750" loading="lazy"></button><figcaption>El reloj del 24</figcaption></figure><figure class="slot reveal"><span class="tape"></span><button type="button"><img src="img/dentro-celular.jpg" alt="En tu celular" width="600" height="750" loading="lazy"></button><figcaption>En tu celular</figcaption></figure></div></div></section>
+<section style="padding-top:0"><div class="wrap"><h2>Lo que dicen desde sus cocinas</h2><p class="lead">Comentarios de personas que recibieron las recetas sin costo, antes del lanzamiento.</p><div class="carousel"><div class="note "><span class="tape"></span><p class="stars" role="img" aria-label="5 de 5 estrellas">★★★★★</p><p>Probé el árbol de queso crema y quedó espectacular. ¡Mucho más fácil de lo que imaginaba!</p></div><div class="note n2"><span class="tape"></span><p class="stars" role="img" aria-label="5 de 5 estrellas">★★★★★</p><p>Me daba muchísimo miedo preparar mi primera cena navideña. Esta guía me dio mucha tranquilidad.</p></div><div class="note n3"><span class="tape"></span><p class="stars" role="img" aria-label="4 de 5 estrellas">★★★★☆</p><p>La lista de compras me facilitó muchísimo la organización. Todo está muy bien explicado.</p></div><div class="note "><span class="tape"></span><p class="stars" role="img" aria-label="5 de 5 estrellas">★★★★★</p><p>Preparé la carlota de limón y a mi familia le encantó. Definitivamente quiero probar las demás recetas.</p></div><div class="note n2"><span class="tape"></span><p class="stars" role="img" aria-label="5 de 5 estrellas">★★★★★</p><p>Todo se ve delicioso y los pasos son súper fáciles de entender, incluso para alguien que casi no cocina.</p></div><div class="note n3"><span class="tape"></span><p class="stars" role="img" aria-label="4 de 5 estrellas">★★★★☆</p><p>Me encantó que incluya un horario para organizar la cena. Justo lo que necesitaba.</p></div><div class="note "><span class="tape"></span><p class="stars" role="img" aria-label="5 de 5 estrellas">★★★★★</p><p>Probé las papas gratinadas y quedaron riquísimas. No sabía que eran tan fáciles de preparar.</p></div><div class="note n2"><span class="tape"></span><p class="stars" role="img" aria-label="5 de 5 estrellas">★★★★★</p><p>Por fin encontré un recetario pensado para quienes no tenemos experiencia en la cocina.</p></div><div class="note n3"><span class="tape"></span><p class="stars" role="img" aria-label="4 de 5 estrellas">★★★★☆</p><p>Muy práctico, bonito y fácil de seguir. El extra de Año Nuevo me pareció un lindo detalle.</p></div><div class="note "><span class="tape"></span><p class="stars" role="img" aria-label="5 de 5 estrellas">★★★★★</p><p>Estaba nerviosa porque este año me toca organizar la cena. Ahora siento que tengo todo bajo control.</p></div></div></div></section>
+
+<style>
+.tag{max-width:520px;margin:0 auto;background:var(--card);color:var(--ink);text-align:center;padding:64px 28px 36px;border-radius:24px;position:relative;border:10px solid transparent;border-image:repeating-linear-gradient(45deg,#A8323A 0 12px,#FFFAF0 12px 24px) 10;border-radius:0;animation:none}
+.bow{position:absolute;width:150px;left:50%;margin-left:-75px;top:-52px}
+.price{font-family:"Young Serif",serif;font-size:72px;color:var(--berry);line-height:1.1}
+.tag ul{list-style:none;margin:8px 0 26px;color:var(--soft)}
+</style>
+<section class="dark" id="comprar" style="padding-top:110px"><div class="tag">
+<svg class="bow" viewBox="0 0 150 90" aria-hidden="true"><g fill="#A8323A" stroke="#7E2229" stroke-width="3" stroke-linejoin="round"><path d="M70 40C40 0 2 8 10 38c6 22 38 18 60 2z"/><path d="M80 40c30-40 68-32 60-2-6 22-38 18-60 2z"/><path d="M68 46 48 86l16-6 6 8 8-40zM82 46l20 40-16-6-6 8-8-40z"/><rect x="63" y="30" width="24" height="22" rx="7"/></g></svg>
+<h2>Regálate un 24 tranquilo</h2>
+<p class="price">$7.99</p>
+<ul><li>16 recetas y menú para 6</li><li>Lista de compras, plan de 3 días y reloj</li><li>PDF para verlo en el celular o imprimirlo</li></ul>
+<a class="btn" href="https://whop.com/checkout/plan_syB3SIdNMdigQ" target="_blank" rel="noopener">Comprar mi guía</a>
+<p class="tiny">Reembolso completo hasta 7 días después de tu compra.</p>
+</div></section>
+
+<style>.faq{max-width:720px;margin:36px auto 0;display:grid;gap:14px}</style>
+<section><div class="wrap"><h2>Preguntas antes de prender el horno</h2><div class="faq"><details class="fold"><summary><span>Nunca he cocinado, ¿es para mí?</span><i aria-hidden="true"></i></summary><p>Sí, está escrita para tu primera vez: pasos cortos, qué comprar y a qué hora hacerlo.</p></details><details class="fold"><summary><span>¿Cómo la recibo?</span><i aria-hidden="true"></i></summary><p>Es una guía en PDF. Pagas en Whop y la descargas desde ahí, sin esperar envíos.</p></details><details class="fold"><summary><span>¿Y si no quiero hacer pavo?</span><i aria-hidden="true"></i></summary><p>Tienes jamón glaseado y pollo al limón. Cambias uno por otro y sigues.</p></details><details class="fold"><summary><span>¿Necesito horno?</span><i aria-hidden="true"></i></summary><p>Para los platos fuertes, sí. Las tres entradas van sin horno.</p></details><details class="fold"><summary><span>¿Puedo pedir reembolso?</span><i aria-hidden="true"></i></summary><p>Sí, el reembolso completo hasta 7 días después de tu compra.</p></details></div></div></section>
+
+<style>
+footer{background:var(--pine);color:var(--cream);text-align:center;padding:56px 20px 30px}
+footer .santa{display:block;width:min(360px,100%);height:auto;margin:16px auto 0}
+.spoon{animation:stir 1.6s ease-in-out infinite;transform-origin:232px 168px}
+@keyframes stir{0%,100%{transform:rotate(-9deg)}50%{transform:rotate(9deg)}}
+.steam path{animation:steam 2.6s ease-in infinite;opacity:0} .steam path:nth-child(2){animation-delay:.8s} .steam path:nth-child(3){animation-delay:1.6s}
+@keyframes steam{0%{opacity:0;transform:translateY(8px)}40%{opacity:.8}100%{opacity:0;transform:translateY(-30px)}}
+.legal{font-size:13px;opacity:.75;max-width:70ch;margin:26px auto 0}
+</style>
+<footer>
+<h2>Papá Noel ya está en la cocina</h2>
+<p class="hand">¿y tú?</p>
+<svg class="santa" viewBox="0 0 360 300" role="img" aria-label="Papá Noel cocinando en una olla">
+ <path d="M70 290c0-90 20-130 75-130s75 40 75 130z" fill="#A8323A"/>
+ <path d="M108 190h74l12 100H96z" fill="#F7EFE2"/><path d="M125 232h40v24a20 20 0 0 1-40 0z" fill="none" stroke="#A8323A" stroke-width="3" stroke-dasharray="6 5"/>
+ <circle cx="145" cy="112" r="44" fill="#F2C7A5"/>
+ <path d="M97 118c-8 50 20 86 48 86s56-36 48-86c-14 20-30 14-48 14s-34 6-48-14z" fill="#fff"/>
+ <path d="M145 130c-10-12-34-6-34 8 14 4 26 2 34-8zm0 0c10-12 34-6 34 8-14 4-26 2-34-8z" fill="#fff" stroke="#E4D9C6" stroke-width="2"/>
+ <path d="M138 144q7 8 14 0" fill="none" stroke="#7E2229" stroke-width="3" stroke-linecap="round"/>
+ <g fill="none" stroke="#3B2A22" stroke-width="4" stroke-linecap="round"><path d="M122 108q7-8 14 0M154 108q7-8 14 0"/></g>
+ <circle cx="145" cy="121" r="8" fill="#E79A8A"/>
+ <path d="M101 84c4-50 50-70 86-48 16 10 24 26 26 44-14-8-18-4-24 8z" fill="#A8323A"/>
+ <rect x="96" y="76" width="98" height="18" rx="9" fill="#fff"/><circle cx="214" cy="84" r="13" fill="#fff"/>
+ <g class="steam" fill="none" stroke="#F7EFE2" stroke-width="5" stroke-linecap="round"><path d="M236 150q-12-14 0-28t0-28"/><path d="M266 150q-12-14 0-28t0-28"/><path d="M296 150q-12-14 0-28t0-28"/></g>
+ <g class="spoon"><path d="M232 190 214 122" stroke="#C99A3B" stroke-width="10" stroke-linecap="round"/><ellipse cx="212" cy="115" rx="10" ry="15" transform="rotate(-15 212 115)" fill="#C99A3B"/><path d="M160 208q30 2 62-42" fill="none" stroke="#A8323A" stroke-width="26" stroke-linecap="round"/><circle cx="223" cy="163" r="15" fill="#4E7A52"/></g>
+ <path d="M206 180h120v66a22 22 0 0 1-22 22h-76a22 22 0 0 1-22-22z" fill="#C99A3B"/><rect x="198" y="170" width="136" height="16" rx="8" fill="#E2BC65"/>
+ <path d="M266 209l6 12 13 2-10 9 3 13-12-7-12 7 3-13-10-9 13-2z" fill="#F7EFE2"/>
+ <path d="M192 196h14v16h-14zM326 196h14v16h-14z" fill="#E2BC65"/>
+ <rect x="190" y="272" width="152" height="18" rx="4" fill="#3B2A22"/><g fill="#F0A23B"><path d="M230 272q-8-8 2-14 0 8 6 14zM264 272q-8-8 2-14 0 8 6 14zM298 272q-8-8 2-14 0 8 6 14z"/></g>
+ <rect y="290" width="360" height="10" fill="#C99A3B"/>
+</svg>
+<p class="legal">Imágenes ilustrativas. Revisa siempre las etiquetas si hay alergias en tu mesa. Bebidas con alcohol solo para mayores de 18 años. Producto digital en PDF, no se envía nada físico.</p>
+</footer>
+
+<style>
+#bar{display:none}
+.swipe{display:none}
+@media(max-width:700px){
+section{padding:52px 18px}
+h2{font-size:30px}
+.ribbon{font-size:17px;padding:4px 0}
+.hero{padding:26px 18px 40px}
+.hero .wrap{display:flex;flex-direction:column;gap:0;align-items:stretch}
+.hero .wrap>div:first-child{display:contents}
+#count{order:1;align-self:center;font-size:17px;padding:4px 14px;margin-bottom:14px}
+.hero h1{order:2;font-size:clamp(31px,9.4vw,40px)}
+.hero .hand{order:3;font-size:21px;margin:8px 0 14px}
+.arch{order:4;max-width:400px;padding:8px;border-radius:170px 170px 16px 16px}
+.arch img{aspect-ratio:5/4;border-radius:162px 162px 10px 10px}
+.hero .btn{order:5;margin:22px 6px 0;padding:17px 16px}
+.hero .tiny{order:6;margin-top:14px}
+.hero p.sub{order:7;margin:18px auto 0}
+.stk{width:54px;height:54px} .arch .stk:first-of-type{left:-10px!important;bottom:18px!important} .arch .stk:last-of-type{right:-10px!important}
+.swipe{display:block;text-align:center;color:var(--berry);font-family:Kalam,cursive;font-size:17px;margin-top:8px}
+.row,.row.four,.phones{display:flex;gap:16px;overflow-x:auto;overflow-y:hidden;scroll-snap-type:x mandatory;margin:0 -18px;padding:18px 18px 28px;scroll-padding-inline:18px;scrollbar-width:none}
+.row>*,.phones>*{flex:none;min-width:0;scroll-snap-align:start}
+.row .pola,.row:not(.four) .pola:last-child{width:72vw;max-width:300px}
+.notes{grid-template-columns:minmax(0,1fr);gap:30px;margin-top:34px} .notes .note{padding:30px 20px 22px}
+.phones .phone{width:62vw;max-width:250px}
+.slots{grid-template-columns:repeat(2,minmax(0,1fr));gap:24px 14px;margin-top:34px}
+.pola figcaption{font-size:18px}
+.cat{margin-top:38px} .cathead{margin-bottom:0}
+.js .reveal{translate:0 24px;rotate:-2deg} .js .reveal.in{translate:0 0;rotate:0deg}
+.clockgrid{gap:14px;margin-top:22px}
+.clockbox{display:flex;align-items:center;justify-content:center;gap:18px;margin:0 -18px;padding:10px 0;border-bottom:2px dashed #F7EFE255}
+.clockbox svg{width:84px} .clockbox output{font-size:34px}
+.hours{gap:10px} .hours button{padding:14px;gap:12px} .hours b{font-size:20px;min-width:56px}
+.fold summary{min-height:60px}
+footer{padding-bottom:calc(110px + env(safe-area-inset-bottom,0px))}
+#bar{display:flex;position:fixed;left:0;right:0;bottom:0;z-index:60;align-items:center;justify-content:space-between;gap:12px;background:var(--card);border-top:5px dashed var(--berry);padding:10px 18px calc(10px + env(safe-area-inset-bottom,0px));box-shadow:0 -6px 18px #0003;translate:0 110%;visibility:hidden;transition:translate .35s,visibility .35s}
+#bar.show{translate:0 0;visibility:visible}
+#bar span{font-family:"Young Serif",serif;font-size:26px;color:var(--berry);line-height:1.1} #bar small{display:block;font:400 13px Nunito,sans-serif;color:var(--soft)}
+#bar .btn{font-size:16px;padding:12px 20px}
+}
+@media(hover:none){.btn:active{transform:scale(.96)} .pola:active{scale:.97} .note:active{rotate:-2deg}}
+</style>
+<div id="bar"><span>$7.99<small>Guía en PDF</small></span><a class="btn" href="https://whop.com/checkout/plan_syB3SIdNMdigQ" target="_blank" rel="noopener">Comprar</a></div>
+
+<style>
+.carousel{display:flex;gap:22px;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;padding:20px 4px 16px;margin-top:22px}
+.carousel::-webkit-scrollbar{display:none}
+.carousel .note{flex:0 0 calc((100% - 44px)/3);min-width:0;scroll-snap-align:start;display:flex;flex-direction:column;justify-content:center;min-height:200px}
+.carousel .note .hand{font-size:23px;margin-bottom:6px}
+@media(max-width:700px){.carousel{gap:36px;padding-inline:18px;margin-inline:-18px;scroll-padding-inline:18px} .carousel .note{flex-basis:100%}}
+.carousel.flow{display:block;overflow:hidden;scroll-snap-type:none;padding-inline:0}
+.track{display:flex;width:max-content;padding:14px 0 10px;animation:run linear infinite}
+.track:hover,.carousel:active .track{animation-play-state:paused}
+.flow .note{flex:0 0 340px;margin-right:26px}
+@media(max-width:700px){.flow .note{flex-basis:74vw;margin-right:20px}}
+.slot{aspect-ratio:auto!important;border:0!important;background:var(--card);padding:8px 8px 10px!important;box-shadow:0 8px 22px #3B2A2226;justify-content:flex-start!important}
+.slot button{border:0;padding:0;background:none;cursor:zoom-in;width:100%} .slot img{width:100%;height:auto}
+.slot figcaption{font-family:"Young Serif",serif;font-size:15px;padding-top:8px;line-height:1.25}
+.note .stars{color:var(--berry);font-size:19px;letter-spacing:2px}
+#zoom{position:fixed;inset:0;z-index:80;background:#1d1410ee;display:none;align-items:center;justify-content:center;padding:18px;cursor:zoom-out}
+#zoom.show{display:flex} #zoom img{max-width:100%;max-height:82vh;border-radius:8px}
+#zoom button{position:absolute;bottom:max(18px,env(safe-area-inset-bottom));left:50%;translate:-50% 0;font:800 17px Nunito,sans-serif;background:var(--cream);color:var(--ink);border:0;border-radius:30px;padding:12px 30px}
+#toast{position:fixed;left:14px;bottom:18px;z-index:55;max-width:min(330px,calc(100% - 28px));display:flex;gap:12px;align-items:center;background:var(--card);color:var(--ink);border:2px dashed var(--berry);border-radius:16px;padding:10px 16px;font-size:15px;line-height:1.35;box-shadow:0 8px 24px #0004;translate:0 180%;opacity:0;visibility:hidden;transition:translate .6s,opacity .6s,visibility .6s;pointer-events:none}
+#toast.show{translate:0 0;opacity:1;visibility:visible}
+#toast b{font-size:24px;color:var(--berry)}
+@media(max-width:700px){#toast{bottom:calc(98px + env(safe-area-inset-bottom,0px))}}
+</style>
+<div id="zoom" role="dialog" aria-label="Página de la guía"><img alt=""><button type="button">Cerrar</button></div>
+<div id="toast" aria-hidden="true"><b>✶</b><span></span></div>
+<script>
+(()=>{
+const vids=[...document.querySelectorAll('.screen video')];
+vids.forEach(v=>{const b=v.parentNode.querySelector('.play');
+b.addEventListener('click',()=>{vids.forEach(o=>{if(o!==v)o.pause()});v.controls=true;b.classList.add('hide');v.play()});
+v.addEventListener('ended',()=>{v.controls=false;v.currentTime=0;b.classList.remove('hide')});});
+const z=document.getElementById('zoom');
+document.querySelectorAll('.slot button').forEach(b=>b.addEventListener('click',()=>{const i=b.querySelector('img');z.querySelector('img').src=i.src;z.querySelector('img').alt=i.alt;z.classList.add('show')}));
+z.addEventListener('click',()=>z.classList.remove('show'));
+addEventListener('keydown',e=>{if(e.key==='Escape')z.classList.remove('show')});
+const still=matchMedia('(prefers-reduced-motion: reduce)').matches;
+if(!still) document.querySelectorAll('.carousel').forEach(c=>{
+  const t=document.createElement('div'); t.className='track';
+  t.append(...c.children);
+  [...t.children].forEach(n=>{const k=n.cloneNode(true);k.setAttribute('aria-hidden','true');t.append(k)});
+  c.append(t); c.classList.add('flow');
+  const speed=()=>t.style.animationDuration=(t.scrollWidth/2/55)+'s';
+  speed(); addEventListener('resize',speed); document.fonts.ready.then(speed);
+});
+const d=Math.round((new Date(2026,11,24)-new Date().setHours(0,0,0,0))/864e5);
+const msgs=['16 recetas y un menú armado para 6 personas.','Incluye lista de compras para tachar.','El reloj del 24 te guarda tiempo para arreglarte.','Las tres entradas van sin horno.','Reembolso completo hasta 7 días después de tu compra.'];
+if(d>1) msgs.unshift('Faltan '+d+' días para Nochebuena.');
+const t=document.getElementById('toast'); let i=0;
+setInterval(()=>{
+  t.querySelector('span').textContent=msgs[i++%msgs.length];
+  t.classList.add('show'); setTimeout(()=>t.classList.remove('show'),4500);
+},10000);
+})();
+</script>
+<script>
+const calm = matchMedia('(prefers-reduced-motion: reduce)').matches;
+const days = Math.round((new Date(2026,11,24) - new Date().setHours(0,0,0,0))/864e5);
+const count = document.getElementById('count');
+if(days>1) count.textContent = 'Faltan ' + days + ' días para Nochebuena';
+else if(days===1) count.textContent = 'Nochebuena es mañana';
+else if(days===0) count.textContent = 'Hoy es Nochebuena';
+
+const io = new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.12});
+document.querySelectorAll('.reveal').forEach(el=>io.observe(el));
+
+const btns=[...document.querySelectorAll('.hours button')];
+function setHour(b){
+  btns.forEach(x=>x.classList.toggle('on',x===b));
+  const h=+b.dataset.h, m=+b.dataset.m;
+  document.getElementById('hh').style.transform=`rotate(${(h%12)*30+m/2}deg)`;
+  document.getElementById('hm').style.transform=`rotate(${m*6+(h-13)*360}deg)`;
+  document.getElementById('now').textContent=b.querySelector('b').textContent;
+}
+setHour(btns[0]);
+btns.forEach(b=>b.addEventListener('click',()=>setHour(b)));
+const hourIO=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting)setHour(e.target)}),{rootMargin:'-48% 0px -40% 0px'});
+btns.forEach(b=>hourIO.observe(b));
+
+const seen=new Map();
+const barIO=new IntersectionObserver(es=>{es.forEach(e=>seen.set(e.target,e.isIntersecting));
+  document.getElementById('bar').classList.toggle('show',![...seen.values()].some(Boolean))});
+document.querySelectorAll('.hero .btn, #comprar').forEach(el=>barIO.observe(el));
+
+if(matchMedia('(hover:hover)').matches && !calm){
+  document.querySelectorAll('.tilt').forEach(el=>{
+    el.addEventListener('pointermove',e=>{const r=el.getBoundingClientRect();
+      el.style.setProperty('--ry',((e.clientX-r.left)/r.width-.5)*9+'deg');
+      el.style.setProperty('--rx',(.5-(e.clientY-r.top)/r.height)*9+'deg')});
+    el.addEventListener('pointerleave',()=>{el.style.removeProperty('--rx');el.style.removeProperty('--ry')});
+  });
+}
+
+if(!calm){
+  const c=document.getElementById('snow'), g=c.getContext('2d'); let W,H;
+  const size=()=>{W=c.width=innerWidth;H=c.height=innerHeight}; size(); addEventListener('resize',size);
+  const flakes=Array.from({length:innerWidth<700?22:40},()=>({x:Math.random(),y:Math.random(),r:1+Math.random()*2.2,v:.3+Math.random()*.6}));
+  let sparks=[];
+  const spark=(x,y)=>{if(sparks.length<60)sparks.push({x,y,a:1,dx:(Math.random()-.5)*2,dy:Math.random()*2-.6})};
+  addEventListener('pointermove',e=>{if(e.pointerType==='mouse')spark(e.clientX,e.clientY)});
+  addEventListener('pointerdown',e=>{for(let i=0;i<9;i++)spark(e.clientX,e.clientY)});
+  (function draw(){
+    g.clearRect(0,0,W,H);
+    g.fillStyle='rgba(255,255,255,.75)'; g.strokeStyle='rgba(201,154,59,.35)';
+    flakes.forEach(f=>{f.y=(f.y+f.v/H)%1;g.beginPath();g.arc(f.x*W+Math.sin(f.y*14)*14,f.y*H,f.r,0,7);g.fill();g.stroke()});
+    sparks.forEach(s=>{s.x+=s.dx;s.y+=s.dy;s.a-=.025;g.save();g.translate(s.x,s.y);g.globalAlpha=Math.max(s.a,0);g.fillStyle='#E2A93B';g.beginPath();
+      for(let i=0;i<8;i++){const r=i%2?2:7,t=i*Math.PI/4;g.lineTo(Math.cos(t)*r,Math.sin(t)*r)}g.fill();g.restore()});
+    sparks=sparks.filter(s=>s.a>0);
+    requestAnimationFrame(draw);
+  })();
+}
+</script>
+</body></html>
